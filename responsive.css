@@ -1,0 +1,214 @@
+@media (max-width: 768px) {
+  .nav-items {
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    background: white;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    border-radius: 10px;
+    display: none;
+    
+  }
+
+  .nav-items.active {
+    display: flex;
+    width: 90%;
+    transition: 0.3s ease-in-out;
+    
+  }
+
+  .hamburger {
+    display: block;
+  }
+.hero{
+  
+  width: 100%;
+  
+}
+.hero .container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.hero-1{
+  width: 100%;
+}
+.dropdown{
+  width: 100%;
+}
+.i1{
+  width: 90%;
+}
+.hero-2{
+  width: 100%;
+}
+
+.cards{
+  display: flex;
+  flex-wrap: wrap;
+}
+.card-1{
+  width: 100%;
+}
+
+.sc1{
+  width: 100%;
+  min-height: 300px;
+}
+.video-container{
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  gap: 20px;
+}
+.v1{
+  width: 100%;
+}
+
+.v2{
+  width: 100%;
+}
+
+.v3{
+  width: 100%;
+}
+.choosing{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  
+
+
+}
+
+.choose-1{
+  width: 100%;
+
+}
+
+.choose-1 img{
+  width: 100%;
+}
+.choose-2{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  /* align-items: center; */
+}
+
+.download-1{
+  display: flex;
+  flex-direction: column;
+}
+
+.items{
+    display: block;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    
+}
+.items h2{
+  text-align: center;
+}
+.items p{
+  text-align: center;
+  margin-bottom: 10px;
+}
+.items img{
+  width: 49%;
+
+  /* margin-left: 10px; */
+}
+
+
+.trust-item{
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.footer-items{
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+
+
+
+}
+.f1{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 20px;
+  
+}
+
+.fi{
+    display: flex;
+    gap: 10px;
+    justify-content:center;
+    align-items: center;
+    width: 100%;
+    flex-direction: column;
+    margin-top: 20px;
+
+
+}
+.f2{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+  margin-bottom: 10px;
+  
+}
+
+.fi1{
+display: flex;
+flex-wrap: wrap;
+width: 100%;
+text-align: center;
+
+
+}
+
+.fi1 h3{
+  display: none;
+}
+
+
+
+.fi2{
+  display: flex;
+}
+.fi2 h3{
+  display: none;
+}
+
+}
+
+.fpara{
+display: flex;
+flex-wrap: wrap;
+width: 100%;
+align-items: center;
+
+}
+
+
+
+
+@media (min-width: 1024px){
+  .sc1{
+    width: 22%;
+  }
+}
